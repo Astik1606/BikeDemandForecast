@@ -1,0 +1,45 @@
+{
+  "validation": {
+    "lightgbm": {
+      "mae": 24.820759098117566,
+      "rmse": 38.49761649615246,
+      "smape": 0.20419596243091456
+    },
+    "seasonal_naive_lag_168": {
+      "mae": 88.03194444444445,
+      "rmse": 139.16878740899085,
+      "smape": 0.550289253356957
+    }
+  },
+  "test": {
+    "lightgbm": {
+      "mae": 20.202757459036313,
+      "rmse": 30.870228295359404,
+      "smape": 0.2223891702395578
+    },
+    "seasonal_naive_lag_168": {
+      "mae": 63.265277777777776,
+      "rmse": 109.59665318288187,
+      "smape": 0.47207953162687827
+    }
+  },
+  "data": {
+    "rows": 17544,
+    "raw_rows": 17379,
+    "imputed_missing_hours": 165,
+    "model_rows": 17376,
+    "train_rows": 15936,
+    "validation_rows": 720,
+    "test_rows": 720,
+    "train_end": "2012-11-01 23:00:00",
+    "validation_end": "2012-12-01 23:00:00",
+    "test_end": "2012-12-31 23:00:00"
+  },
+  "training": {
+    "best_iteration": 512,
+    "feature_count": 15,
+    "validation_hours": 720,
+    "test_hours": 720,
+    "split_strategy": "chronological_holdout"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "format_version": 1,
+  "feature_columns": [
+    "lag_1",
+    "lag_2",
+    "lag_24",
+    "lag_48",
+    "lag_168",
+    "rolling_mean_24",
+    "rolling_mean_168",
+    "rolling_std_24",
+    "rolling_std_168",
+    "hour_sin",
+    "hour_cos",
+    "dayofweek_sin",
+    "dayofweek_cos",
+    "month",
+    "is_weekend"
+  ],
+  "lags": [
+    "lag_1",
+    "lag_2",
+    "lag_24",
+    "lag_48",
+    "lag_168"
+  ],
+  "minimum_history_hours": 168,
+  "maximum_horizon_hours": 168
+}
